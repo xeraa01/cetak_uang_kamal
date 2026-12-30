@@ -1,0 +1,102 @@
+{
+  "repo": "catat_uang_kamal",
+  "generatedForCommit": null,
+  "files": [
+    {
+      "path": ".bikinpakeaiignore",
+      "reason": "needs_summary",
+      "language": null,
+      "size": 265
+    },
+    {
+      "path": ".claude/skills/bikinpakeai/SKILL.md",
+      "reason": "needs_summary",
+      "language": "markdown",
+      "size": 37547
+    },
+    {
+      "path": ".codex/skills/bikinpakeai/SKILL.md",
+      "reason": "needs_summary",
+      "language": "markdown",
+      "size": 37547
+    },
+    {
+      "path": "AGENTS.md",
+      "reason": "needs_summary",
+      "language": "markdown",
+      "size": 37305
+    },
+    {
+      "path": "mobile/.claude/settings.json",
+      "reason": "needs_summary",
+      "language": "json",
+      "size": 71
+    },
+    {
+      "path": "mobile/.gitignore",
+      "reason": "needs_summary",
+      "language": null,
+      "size": 440
+    },
+    {
+      "path": "mobile/AGENTS.md",
+      "reason": "needs_summary",
+      "language": "markdown",
+      "size": 6193
+    },
+    {
+      "path": "mobile/app.json",
+      "reason": "needs_summary",
+      "language": "json",
+      "size": 642
+    },
+    {
+      "path": "mobile/App.tsx",
+      "reason": "changed",
+      "language": "typescript",
+      "size": 32398
+    },
+    {
+      "path": "mobile/components/CategoryPicker.tsx",
+      "reason": "needs_summary",
+      "language": "typescript",
+      "size": 3026
+    },
+    {
+      "path": "mobile/components/RupiahInput.tsx",
+      "reason": "needs_summary",
+      "language": "typescript",
+      "size": 1923
+    },
+    {
+      "path": "mobile/index.ts",
+      "reason": "needs_summary",
+      "language": "typescript",
+      "size": 307
+    },
+    {
+      "path": "mobile/LICENSE",
+      "reason": "needs_summary",
+      "language": null,
+      "size": 1106
+    },
+    {
+      "path": "mobile/package-lock.json",
+      "reason": "needs_summary",
+      "language": "json",
+      "size": 241362
+    },
+    {
+      "path": "mobile/package.json",
+      "reason": "needs_summary",
+      "language": "json",
+      "size": 453
+    },
+    {
+      "path": "mobile/tsconfig.json",
+      "reason": "needs_summary",
+      "language": "json",
+      "size": 85
+    }
+  ]
+}

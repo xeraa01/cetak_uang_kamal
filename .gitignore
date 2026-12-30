@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment dan rahasia
+.env
+.env.*
+!.env.example
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Build dan cache
+build/
+coverage/
+*.tsbuildinfo
+
+# Sistem operasi dan editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,112 @@
+{
+  "name": "Catat Duit - GPT 6.3 Astra",
+  "plan": "6aaf7066-7422-4c9b-b835-b56fba78c9cf",
+  "code": "catat-duit-gpt-6-3-astra",
+  "pages": [
+    {
+      "id": "catat",
+      "name": "Catat Duit – Halaman Utama",
+      "route": "/catat",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/catat.page.jsx"
+    },
+    {
+      "id": "riwayat",
+      "name": "Riwayat Transaksi",
+      "route": "/riwayat",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/riwayat.page.jsx"
+    },
+    {
+      "id": "analisis",
+      "name": "Analisis Bulanan",
+      "route": "/analisis",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/analisis.page.jsx"
+    },
+    {
+      "id": "pengaturan",
+      "name": "Pengaturan",
+      "route": "/pengaturan",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/pengaturan.page.jsx"
+    },
+    {
+      "id": "transaksi",
+      "name": "Catat Transaksi",
+      "route": "/transaksi",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/transaksi.page.jsx"
+    },
+    {
+      "id": "detail",
+      "name": "Detail Transaksi",
+      "route": "/detail",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/detail.page.jsx"
+    },
+    {
+      "id": "kategori",
+      "name": "Kategori Transaksi",
+      "route": "/kategori",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/kategori.page.jsx"
+    },
+    {
+      "id": "batas",
+      "name": "Batas Pengeluaran",
+      "route": "/batas",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/batas.page.jsx"
+    },
+    {
+      "id": "ekspor",
+      "name": "Ekspor Data",
+      "route": "/ekspor",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/ekspor.page.jsx"
+    },
+    {
+      "id": "profil",
+      "name": "Profil Saya",
+      "route": "/profil",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/profil.page.jsx"
+    },
+    {
+      "id": "masuk",
+      "name": "Masuk",
+      "route": "/masuk",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/masuk.page.jsx"
+    },
+    {
+      "id": "daftar",
+      "name": "Daftar Akun",
+      "route": "/daftar",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/daftar.page.jsx"
+    },
+    {
+      "id": "pulihkan",
+      "name": "Lupa Kata Sandi",
+      "route": "/pulihkan",
+      "width": 402,
+      "height": 874,
+      "file": "src/pages/pulihkan.page.jsx"
+    }
+  ],
+  "pulledAt": "2026-12-30T15:50:51.039Z"
+}
